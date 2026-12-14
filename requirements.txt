@@ -1,0 +1,16 @@
+customtkinter
+pandas
+paramiko
+scp
+APScheduler<4
+openpyxl
+Pillow
+keyring
+dnspython
+pyte==0.8.2
+comtypes
+psutil
+pywin32
+pywinpty
+tksheet
+tkcalendar
